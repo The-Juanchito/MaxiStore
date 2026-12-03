@@ -1,0 +1,1 @@
+document.addEventListener('DOMContentLoaded',()=>{const b=document.getElementById('toggle'),n=document.getElementById('nav');if(b&&n)b.addEventListener('click',()=>n.classList.toggle('open'));});

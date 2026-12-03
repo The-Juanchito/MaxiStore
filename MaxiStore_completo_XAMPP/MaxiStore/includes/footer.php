@@ -1,0 +1,1 @@
+<footer class="footer"><img src="<?= BASE_URL ?>/imagenes/logo.svg" alt="MaxiStore"><p>Todo en un solo lugar.</p><small>© <?= date('Y') ?> MaxiStore</small></footer>

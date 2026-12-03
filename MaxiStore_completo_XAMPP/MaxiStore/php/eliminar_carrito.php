@@ -1,0 +1,1 @@
+<?php require_once __DIR__.'/conexion.php';unset($_SESSION['carrito'][(int)($_GET['id']??0)]);header('Location: carrito.php');exit;
